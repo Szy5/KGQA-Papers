@@ -11,4 +11,4 @@ These cross-paper observations were imported from the source survey and last rev
 7. **跨 KG 迁移。** 绝大多数训练式方法只在 Freebase 上验证；KG-R1、KGFR、UltRAG、KGVoyager、PYTHIA 在做，但训练式智能体的跨 schema 迁移仍会退化。
 8. **成本。** 免训练智能体普遍自述延迟/token 成本高且依赖闭源大模型——这是训练小模型路线的共同动机。
 
-[Back to the paper list](../README.md)
+[Back to KGQA paper list](README.md) · [Repository Home](../README.md)

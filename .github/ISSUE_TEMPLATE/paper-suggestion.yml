@@ -1,5 +1,5 @@
 name: Paper suggestion
-description: Suggest a KGQA paper for the list
+description: Suggest a paper for one of the four research tracks
 title: "[Paper] "
 labels:
   - paper-suggestion
@@ -25,26 +25,23 @@ body:
     validations:
       required: true
   - type: dropdown
-    id: topic
+    id: track
     attributes:
-      label: Suggested topic
+      label: Research track
       options:
-        - Training and reinforcement learning
-        - Process rewards and search
-        - Data, benchmarks, and evaluation
-        - Training-free agentic exploration
-        - Retrieval, path generation, and GNN retrievers
-        - Semantic parsing and Text-to-SPARQL
-        - Incomplete, noisy, or open-world KGs
-        - Temporal KGQA
-        - Trustworthy, private, federated, or domain KGQA
-        - Self-play and self-evolution
+        - KGQA (kgqa/)
+        - Self-Play & Self-Evolution (self-play/)
+        - AI + Education (ai-edu/)
+        - Multimodal Agentic Search & Benchmarks (multimodal-agentic-search/README.md)
+        - Explicit MMKG-RAG (multimodal-agentic-search/mmkg-rag.md)
+        - Document MMGraphRAG (multimodal-agentic-search/mmgraph-rag.md)
+        - Surveys (multimodal-agentic-search/surveys.md)
     validations:
       required: true
   - type: textarea
     id: relevance
     attributes:
-      label: KGQA relevance and contribution
+      label: Relevance and contribution
       description: Briefly explain what the paper contributes and why it belongs.
     validations:
       required: true
