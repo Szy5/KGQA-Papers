@@ -34,7 +34,7 @@ Papers are organized into four primary research directories:
 Standard row format:
 
 ```markdown
-| YYYY-MM-DD | Paper ([YYMM.NNNNN](https://arxiv.org/abs/YYMM.NNNNN), Venue) | One-sentence contribution | One-sentence limitation or open question |
+| YYYY-MM-DD | Paper ([YYMM.NNNNN](https://arxiv.org/abs/YYMM.NNNNN)) | Venue / arXiv | One-sentence contribution | One-sentence limitation or open question |
 ```
 
 In the pull request, include a short explanation of the paper's relevance to the chosen track.
